@@ -1,5 +1,7 @@
 # AVC Team 36 Log
 
+You can access the log reports by the links on the right side of the screen
+
 | Log | Date |
 |----------|------|
 | Log 1 | Sunday 31st April |
