@@ -1,0 +1,3 @@
+### Thursday 11 June - Zoom call
+
+Today was a busy week for us so the girls weren't able to complete all the test cases. Therefore, we did not have much to talk about other than explore other options and make sure that the test cases are completed by tomorrow. We are a bit behind, however, over this next week we do not have many conflicting assignments so it is a good opportunity for us to get back on track and work towards finishing the project. Josh has started coding completion, which means that we also need to start writing completion test cases.
