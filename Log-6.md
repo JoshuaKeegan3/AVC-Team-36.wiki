@@ -7,3 +7,5 @@ Whilst Michael, Deepika and Janelle have been working on test cases. Core test c
 I have told the team to ensure that they keep track on their individual logs and that it is a good idea to make a start on their report as it is due in just over a week and it needs to be thorough.
 
 As the completion code is nearly completed, we will be working hard over these next few days to tackle the challenge code. Test cases will be similar to core and completion so we just need to adapt them slightly to fit the requirements.
+
+We are on track with our project plan in terms of coding, but test cases are just slightly behind.
