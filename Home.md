@@ -10,3 +10,5 @@ You can access the log reports by the links on the right side of the screen
 | Log 4 | Tuesday 9th June |
 | Log 5 | Thursday 11 June |
 | Log 6 | Monday 15 June |
+| Log 7 | Tuesday 16 June |
+| Log 8 | Thursday 18 June |
