@@ -12,7 +12,7 @@ The project plan has been handed in with all the information that is needed for 
 - Ask the team if they have any questions so I can ask Arthur them at the lecture tomorrow
 
 #### Josh:
-- Start brainstorming how we can do core
+- Josh has created the GitHub repository and just rechecking all the settings
 
 #### Janelle, Deepika, and Michael:
 - Work out how to install the SFML library onto their computers.
