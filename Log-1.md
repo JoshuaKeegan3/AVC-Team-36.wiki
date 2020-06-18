@@ -4,12 +4,14 @@ Today we all met each other for the first time via zoom. As this project is now 
 
 ### To do : 
 
-Jasmine: Write up our team plan that is due on Thursday 4th June. The log needs to include...
+#### JASMINE: 
+
+Write up our team plan that is due on Thursday 4th June. The log needs to include...
 - Communication details
 - Team members and contact info
 - Installation process
 - Deadlines to note
 - Conflicts with the project from other courses
 - Timeline
-- Project log for when I update the wiki
+- A project log for when I update the wiki
 - Possible test cases for core, completion and maybe challenge if we get around to doing it
