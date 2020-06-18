@@ -7,8 +7,23 @@ Josh successfully coded the core over the weekend which is really exciting! He c
 
 ### Are we on track with our timeline?
 
-We have finished core so we are on track with our timeline. We have not finished the test cases yet, but that is something that we are going to continue with over the next couple of days.
+Josh finished the core code so we are on track with our timeline. We have not finished the test cases yet, but that is something that we are going to continue with over the next couple of days.
 
-To do:
+### To do:
+
+#### Jasmine:
+- Update wiki
+- Check that we are up to date
+- Have a look at core code and see if we can change anything
+
+#### Josh:
+- Finalise core code
+- Start completion code
+
+#### Janelle, Deepika and Michael:
+- Core test cases
+
+#### Team:
+- Explore options of how we can approach completion
 
 
