@@ -14,5 +14,5 @@ The project plan has been handed in with all the information that is needed for 
 #### JOSH:
 - Start brainstorming how we can do core
 
-#### JANELLA, DEEPIKA, AND MICHAEL:
+#### JANELLE, DEEPIKA, AND MICHAEL:
 - Work out how to install the SFML library onto their computers.
