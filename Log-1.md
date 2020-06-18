@@ -4,7 +4,7 @@ Today we all met each other for the first time via zoom. As this project is now 
 
 ### To do : 
 
-#### JASMINE: 
+#### Jasmine: 
 
 Write up our team plan that is due on Thursday 4th June. The log needs to include...
 - Communication details
