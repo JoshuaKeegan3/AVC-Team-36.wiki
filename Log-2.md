@@ -7,12 +7,12 @@ The project plan has been handed in with all the information that is needed for 
 
 ### To do:
 
-Jasmine: 
+#### JASMINE: 
 - Make sure I am active on FB messenger just in case there are any issues that I can try resolve
 - Ask the team if they have any questions so I can ask Arthur them at the lecture tomorrow
 
-Josh:
+#### JOSH:
 - Start brainstorming how we can do core
 
-Janelle, Deepika, and Michael
+#### JANELLA, DEEPIKA, AND MICHAEL:
 - Work out how to install the SFML library onto their computers.
